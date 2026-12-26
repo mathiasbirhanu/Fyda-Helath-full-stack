@@ -38,7 +38,7 @@ appsettings.*.local.json
 *.local
 
 # Local tooling and OS files
-.claude/
+
 .idea/
 .DS_Store
 Thumbs.db
