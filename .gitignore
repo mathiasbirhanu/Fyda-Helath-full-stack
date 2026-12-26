@@ -1,0 +1,45 @@
+# .NET build output
+bin/
+obj/
+TestResults/
+*.trx
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Node / Vite / front-end build output
+node_modules/
+dist/
+dist-ssr/
+.tanstack/
+.vite/
+*.tsbuildinfo
+.eslintcache
+coverage/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test artefacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+*.local
+
+# Local tooling and OS files
+.claude/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
